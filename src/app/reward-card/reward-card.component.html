@@ -1,0 +1,35 @@
+<article class="reward-card">
+  <div class="media">
+    <img [src]="getImageUrl()" alt="{{ reward.name }}" />
+  </div>
+  <div class="body">
+    <div class="title-row">
+      <h3 class="title">{{ reward.name }}</h3>
+      <div class="points">{{ reward.points }} Points</div>
+    </div>
+
+    <p class="desc">{{ reward.description || '' }}</p>
+
+    <div class="meta-row">
+      <div class="status">
+        <span *ngIf="isOutOfStock()" class="out">Out of Stock</span>
+        <span *ngIf="isHighDemand()" class="high"
+          >On High Demand (Only {{ reward.quantity }} left)</span
+        >
+        <span *ngIf="!isOutOfStock() && !isHighDemand()" class="available"
+          >Available ({{
+            reward.quantity == null ? '—' : reward.quantity
+          }})</span
+        >
+      </div>
+      <div class="action">
+        <button class="redeem" [disabled]="isOutOfStock()">Redeem</button>
+      </div>
+    </div>
+
+    <div class="validity" *ngIf="reward.valid_until">
+      <span class="label">Valid Until</span>
+      <span class="date">{{ reward.valid_until | date : 'dd-MM-yyyy' }}</span>
+    </div>
+  </div>
+</article>

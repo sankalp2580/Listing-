@@ -1,0 +1,71 @@
+<section class="listing">
+  <div class="search-row">
+    <input
+      [(ngModel)]="searchTerm"
+      (input)="applyFilters()"
+      placeholder="Search rewards, e.g. 'coffee'"
+    />
+    <div class="controls">
+      <button class="sort-btn" (click)="toggleSortPanel()">
+        Sort
+        <span class="caret">▾</span>
+      </button>
+    </div>
+  </div>
+
+  <div class="content-grid">
+    <aside class="left-col">
+      <div class="panel">
+        <h4>Categories</h4>
+        <ul class="categories">
+          <li *ngFor="let c of categories">
+            <label>
+              <input
+                type="checkbox"
+                [value]="c"
+                [(ngModel)]="categorySelection[c]"
+                (change)="applyFilters()"
+              />
+              {{ c }}
+            </label>
+          </li>
+        </ul>
+      </div>
+
+      <div class="panel">
+        <h4>Applied Filters</h4>
+        <div class="chips">
+          <span
+            class="chip"
+            *ngFor="let cat of getSelectedCategories()"
+            (click)="clearCategory(cat)"
+          >
+            {{ cat }} ✕
+          </span>
+          <span *ngIf="getSelectedCategories().length === 0" class="chip empty"
+            >No filters applied</span
+          >
+        </div>
+      </div>
+    </aside>
+
+    <div class="right-col">
+      <app-sort-panel
+        *ngIf="sortPanelOpen"
+        (selectSort)="setSort($event)"
+        (close)="sortPanelOpen = false"
+      ></app-sort-panel>
+
+      <div class="list-grid">
+        <app-reward-card
+          *ngFor="let item of filteredItems"
+          [reward]="item"
+        ></app-reward-card>
+
+        <div *ngIf="filteredItems.length === 0" class="empty">
+          No rewards found.
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

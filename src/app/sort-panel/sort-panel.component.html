@@ -1,0 +1,31 @@
+<div class="filter-sort-container" class="sort-panel" [class.open]="open">
+  <div class="header-row">
+    <h4>Filter By</h4>
+    <button class="reset-all">Reset All</button>
+  </div>
+
+  <hr class="separator" />
+
+  <div class="sort-section">
+    <h4>Sort</h4>
+    <div class="sort-options">
+      <button
+        class="sort-btn"
+        [class.active]="currentSort === 'a-z'"
+        (click)="pick('a-z')"
+      >
+        A to Z
+      </button>
+      <button
+        class="sort-btn"
+        [class.active]="currentSort === 'z-a'"
+        (click)="pick('z-a')"
+      >
+        Z to A
+      </button>
+    </div>
+  </div>
+  <div class="apply-button-area">
+    <button class="apply-btn" (click)="applyAndClose()">Apply</button>
+  </div>
+</div>

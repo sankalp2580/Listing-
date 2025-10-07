@@ -1,0 +1,32 @@
+/* global variables */
+$primary: #0b5ed7;
+$muted: #6c757d;
+$card-bg: #fff;
+$light-bg: #f6f8fb;
+$accent: #ff7a00;
+
+* {
+  box-sizing: border-box;
+}
+html,
+body,
+#root,
+app-root {
+  height: 100%;
+  margin: 0;
+  font-family: Inter, Roboto, Arial, sans-serif;
+  background: $light-bg;
+  color: #222;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 16px;
+}

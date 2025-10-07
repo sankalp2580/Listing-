@@ -1,0 +1,127 @@
+.reward-card {
+  background: #ffffff;
+  border-radius: 12px;
+  border: 1px solid #e5e9f2;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: all 0.2s ease-in-out;
+  cursor: pointer;
+}
+
+.reward-card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transform: translateY(-2px);
+}
+
+.reward-card .media img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  display: block;
+  border-bottom: 1px solid #f1f3f9;
+}
+
+.reward-card .body {
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  background-color: #fff;
+}
+
+.reward-card .title-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.reward-card .title {
+  font-size: 15px;
+  font-weight: 600;
+  color: #222;
+  margin: 0;
+}
+
+.reward-card .points {
+  font-weight: 700;
+  color: #5b6ef5;
+  font-size: 14px;
+}
+
+.reward-card .desc {
+  font-size: 13px;
+  color: #6c7a91;
+  margin: 0;
+  min-height: 38px;
+  line-height: 1.4;
+}
+
+.reward-card .meta-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 6px;
+}
+
+.reward-card .status {
+  font-size: 13px;
+  color: #555;
+}
+
+.reward-card .status .out {
+  color: #e74c3c;
+  font-weight: 600;
+}
+
+.reward-card .status .high {
+  color: #f39c12;
+  font-weight: 600;
+}
+
+.reward-card .status .available {
+  color: #27ae60;
+  font-weight: 600;
+}
+
+.reward-card .action .redeem {
+  padding: 6px 14px;
+  border-radius: 8px;
+  border: none;
+  background: #5b6ef5;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.reward-card .action .redeem:hover {
+  background: #4c5ee4;
+}
+
+.reward-card .action .redeem[disabled] {
+  background: #c4c8d0;
+  cursor: not-allowed;
+}
+
+.reward-card .validity {
+  margin-top: 8px;
+  font-size: 12px;
+  color: #8b8fa2;
+  text-align: right;
+  border-top: 1px solid #f1f3f9;
+  padding-top: 6px;
+}
+
+.reward-card .validity .label {
+  color: #9a9ea8;
+  margin-right: 4px;
+  font-weight: 500;
+}
+
+.reward-card .validity .date {
+  color: #2f3b52;
+  font-weight: 600;
+}

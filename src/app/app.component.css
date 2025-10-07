@@ -1,0 +1,10 @@
+.app-root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+main.container {
+  flex: 1 0 auto;
+  padding-top: 24px;
+  padding-bottom: 24px;
+}

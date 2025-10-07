@@ -1,0 +1,51 @@
+.app-header {
+  background: #fff;
+  border-bottom: 1px solid #e6e9ef;
+  .header-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 0;
+
+    .logo img {
+      height: 36px;
+    }
+
+    .icons {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+    }
+    .icon-btn {
+      background: transparent;
+      border: none;
+      font-size: 18px;
+      padding: 8px;
+      cursor: pointer;
+    }
+    .profile-btn {
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      border: none;
+      background: #0b5ed7;
+      color: #fff;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .profile-logo {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      border: none;
+      background: red;
+      color: #fff;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .logo-mark {
+      padding-top: 13px;
+      padding-left: 16px;
+    }
+  }
+}
